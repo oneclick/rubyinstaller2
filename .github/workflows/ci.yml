@@ -17,13 +17,13 @@ jobs:
         include:
         - target_ruby: "4.1.0"
           arch: "x64-ucrt"
-          build_ruby: "3.3.13/x64"
+          build_ruby: "3.3.14/x64"
           run_ruby_spec: master
           runon: windows-latest
 
         - target_ruby: "4.1.0"
           arch: "arm-ucrt"
-          build_ruby: "3.4.12/aarch64"
+          build_ruby: "3.4.13/aarch64"
           run_ruby_spec: master
           runon: windows-11-arm
 
